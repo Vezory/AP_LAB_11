@@ -1,0 +1,4 @@
+Hello world from RI-13
+Algorithms and programming Lab 11.1 (C)
+Test sample with n7o inside third line
+Another normal line with no direct match
